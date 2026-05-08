@@ -19,7 +19,7 @@ VERSION: 1.0.0  |  SIZE: 3.2 MB  |  ANDROID 8.0+
 --------------------------------------------------------------------------------
                     🚀 QUICK INSTALL GUIDE
 --------------------------------------------------------------------------------
-1.  UNZIP this folder(Or goto YTmp3->release->YTmp3.apk and install the apk file.)
+1.  Install YTmp3.apk on your device
 2.  ENABLE "Install unknown apps":
     - Settings → Apps → Files/Chrome → Allow from this source
 3.  TAP: YTmp3.apk → INSTALL
